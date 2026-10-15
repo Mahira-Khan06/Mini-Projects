@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <div class="background-art">
+        <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+            <path d="M0 0 H650 C580 130 450 160 350 130 C200 100 150 240 0 190 Z"
+                  fill="#f7b9c3"/>
+
+            <path d="M0 300 C180 330 200 440 350 450 C470 460 390 580 230 650 C120 700 70 750 0 780 Z"
+                  fill="#c94469"/>
+
+            <path d="M0 720 C200 560 330 620 470 720 C650 850 850 800 1030 710 C1200 630 1300 680 1440 560 L1440 900 L0 900 Z"
+                  fill="#ffe8dc"/>
+
+            <path d="M1000 0 H1440 C1320 90 1240 170 1140 150 C1070 130 1020 70 1000 0 Z"
+                  fill="#c95b79"/>
+
+            <path d="M160 0 C260 130 370 140 420 40 S540 -10 600 90"
+                  fill="none" stroke="#fff0e7" stroke-width="3"/>
+
+            <path d="M1440 600 C1320 640 1320 790 1200 900"
+                  fill="none" stroke="#fff0e7" stroke-width="3"/>
+
+            <g fill="#fff0e7">
+                <circle cx="130" cy="230" r="4"/>
+                <circle cx="155" cy="250" r="3"/>
+                <circle cx="135" cy="270" r="4"/>
+                <circle cx="1290" cy="280" r="4"/>
+                <circle cx="1310" cy="300" r="3"/>
+                <circle cx="1275" cy="315" r="4"/>
+            </g>
+        </svg>
+    </div>
+
+    <main class="counter-card">
+
+        <h2 id="counter">Counter</h2>
+
+        <label id="ncounter">0</label>
+
+        <div id="btnContainer">
+            <button id="decrease" class="buttons">-</button>
+            <button id="reset" class="buttons">Reset</button>
+            <button id="increase" class="buttons">+</button>
+        </div>
+
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>

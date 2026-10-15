@@ -1,0 +1,86 @@
+body {
+    text-align: center;
+    background: linear-gradient(
+        120deg,
+        #e98599,
+        #f6c7c3,
+        #f9e4d8
+    );
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Trebuchet MS", cursive;
+}
+
+.background-art {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+
+}
+
+.counter-card {
+    padding: 40px;
+    width: min(85%, 500px);
+    background-color: rgba(255, 240, 232, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 30px;
+    box-shadow: 5px 10px 30px rgba(90, 40, 60, 0.2);
+    backdrop-filter: blur(8px);
+}
+
+#counter {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #71364d;
+    margin-top: 0;
+    margin-bottom: 30px;
+    font-family: "Trebuchet MS", cursive;
+}
+
+#ncounter {
+    display: block;
+    font-size: 5em;
+    font-weight: bold;
+    color: #71364d;
+    margin-bottom: 30px;
+}
+
+#btnContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+#btnContainer button {
+    font-size: 1.3em;
+    font-family: "Trebuchet MS", cursive;
+    border: 1px solid #fff0e7;
+    border-radius: 15px;
+    box-shadow: 0 5px 12px rgba(90, 40, 60, 0.2);
+}
+
+.buttons {
+    padding: 12px 22px;
+    font-weight: bold;
+    color: #71364d;
+    background-color: #ffe8d0;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.buttons:hover {
+    background-color: #f3b2bf;
+    transform: translateY(-3px);
+}
+
+.buttons:active {
+    transform: scale(0.95);
+}
