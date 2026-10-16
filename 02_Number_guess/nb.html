@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number_guesser</title>
+    <link rel = "stylesheet" href = "nb.css">
+</head>
+<body id="body">
+<main class = "game-card">
+    <div class = "background-art">
+        <svg viewBox = 0 0 1400 900 preserveAspectRatio = "xMidYMid slice">
+           <path d="M0 0 H650 C580 130 450 160 350 130 C200 100 150 240 0 190 Z"
+                fill="#a9c69a"/>
+
+            <path d="M0 300 C180 330 200 440 350 450 C470 460 390 580 230 650 C120 700 70 750 0 780 Z"
+                fill="#a9c69a"/>
+
+            <path d="M0 720 C200 560 330 620 470 720 C650 850 850 800 1030 710 C1200 630 1300 680 1440 560 L1440 900 L0 900 Z"
+                fill="#b9d4a1"/>
+
+            <path d="M1000 0 H1440 C1320 90 1240 170 1140 150 C1070 130 1020 70 1000 0 Z"
+                fill="#c6dcb0"/>
+
+            <path d="M160 0 C260 130 370 140 420 40 S540 -10 600 90"
+                fill="none" stroke="#f8f3df" stroke-width="3"
+                stroke-dasharray="10 12"/>
+
+            <path d="M1440 400 C1320 440 1320 590 1200 620 S1100 780 1000 900"
+                fill="none" stroke="#f8f3df" stroke-width="3"
+                stroke-dasharray="10 12"/>
+
+            <path d="M0 870 C150 800 250 850 350 900"
+                fill="none" stroke="#f8f3df" stroke-width="3"
+                stroke-dasharray="10 12"/>
+        </svg>
+    </div>
+
+    <img src = "images/leaves.png" class = "leaves" alt="">
+    <img src ="images/bunny.png" class = "bunny" alt="">
+    <img src = "images/books.png" class = "books" alt = "">
+
+    <!-- main section-->
+
+    <h1 id="title"> Number Guessing Game </h1>
+    <h3 id = "h3"> I'm thinking of a number between 1 and 100...</h3>
+    <p class ="instruction"> Can you guess it?</p>
+
+    <div id = "button">
+        <input type = "number" id ="guess" placeholder = "Enter your guess" min = "1" max = "100">
+        <button id = "submit">Submit</button>
+    </div>
+
+
+    <div class = "info-container">
+        <div class = "info-box">
+            <h4>Attempts</h4>
+            <p id = "attempts">0</p>
+        </div>
+        <div class="info-box">
+                <h4></h4>
+                <img id = "bulbasaur" src =" " alt = "" class = "bulbasaur">
+        </div>
+
+        <div class="info-box">
+                <h4>Timer</h4>
+                <p id = "timer">00:00</p>
+        </div>
+    </div>
+</main>
+    <script src = "nb.js"></script>
+</body>
+</html>
