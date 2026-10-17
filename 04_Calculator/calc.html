@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="calc.css">
+</head>
+<body>
+
+    <div class="star star-one"></div>
+    <div class="star star-two"></div>
+    <div class="star star-three"></div>
+
+    <main class="page">
+        <h1>Mini Calculator<span>.</span></h1>
+
+        <section class="orbit-stage">
+
+            <div class="orbit-ring ring-one">
+                <span class="planet planet-one"></span>
+            </div>
+
+            <div class="orbit-ring ring-two">
+                <span class="planet planet-two"></span>
+            </div>
+
+            <div class="orbit-ring ring-three"></div>
+            <div class="calculator">
+
+                <div class="calculator-heading">
+                    <span class="little-orbit-icon">◎</span>
+                    <span>CALC </span>
+                    <span class="status-dot"></span>
+                </div>
+
+                <div class="display">
+                    <div id="previous-operation"
+                         class="previous-operation"></div>
+
+                    <div id="current-value"
+                         class="current-value">0</div>
+                </div>
+
+                <div class="keypad">
+                    <button class="key utility" data-action="clear">AC</button>
+                    <button class="key utility" data-action="sign">+/-</button>
+                    <button class="key utility" data-action="percent">%</button>
+                    <button class="key operator" data-operator="/">÷</button>
+
+                    <button class="key" data-number="7">7</button>
+                    <button class="key" data-number="8">8</button>
+                    <button class="key" data-number="9">9</button>
+                    <button class="key operator" data-operator="*">×</button>
+
+                    <button class="key" data-number="4">4</button>
+                    <button class="key" data-number="5">5</button>
+                    <button class="key" data-number="6">6</button>
+                    <button class="key operator" data-operator="-">−</button>
+
+                    <button class="key" data-number="1">1</button>
+                    <button class="key" data-number="2">2</button>
+                    <button class="key" data-number="3">3</button>
+                    <button class="key operator" data-operator="+">+</button>
+
+                    <button class="key zero" data-number="0">0</button>
+                    <button class="key" data-action="decimal">.</button>
+                    <button class="key operator" data-action="equals">=</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="calc.js"></script>
+</body>
+</html>
