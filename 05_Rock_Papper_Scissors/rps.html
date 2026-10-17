@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rock Paper Scissors</title>
+
+    <link rel="stylesheet" href="rps.css">
+</head>
+
+<body>
+
+    <main class="game">
+        <header class="heading">
+
+            <h1>Rock Paper Scissors</h1>
+
+        </header>
+
+        <section class="choices" aria-label="Choose your move">
+
+            <button class="choice" data-choice="rock">
+                <span class="bubble-icon">
+                    <img src="images/rock.png" alt="Rock">
+                </span>
+
+                <span class="choice-name">ROCK</span>
+            </button>
+
+            <button class="choice" data-choice="paper">
+                <span class="bubble-icon">
+                    <img src="images/paper.png" alt="Paper">
+                </span>
+
+                <span class="choice-name">PAPER</span>
+            </button>
+
+            <button class="choice" data-choice="scissors">
+                <span class="bubble-icon">
+                    <img src="images/scissors.png" alt="Scissors">
+                </span>
+
+                <span class="choice-name">SCISSORS</span>
+            </button>
+
+        </section>
+
+        <section class="result-card" aria-live="polite">
+
+            <div class="result-top">
+                <span class="sparkle">✧</span>
+                <p id="result-message">Make your move!</p>
+                <span class="sparkle">✧</span>
+            </div>
+
+            <div class="round-details">
+
+                <div class="player-result">
+                    <span class="player-label">YOU</span>
+                    <span class="picked-move" id="player-move">?</span>
+                </div>
+
+                <span class="versus">VS</span>
+
+                <div class="player-result">
+                    <span class="player-label">JELLYFISH</span>
+                    <span class="picked-move" id="computer-move">?</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="scoreboard">
+
+            <div class="score">
+                <span class="score-label">YOUR SCORE</span>
+                <span class="score-number" id="player-score">0</span>
+            </div>
+
+            <span class="score-divider">✦</span>
+
+            <div class="score">
+                <span class="score-label">JELLYFISH</span>
+                <span class="score-number" id="computer-score">0</span>
+            </div>
+
+        </section>
+
+        <button class="reset-button" id="reset-button">
+            ↻ &nbsp; Reset
+        </button>
+
+    </main>
+
+    <script src="rps.js"></script>
+
+</body>
+</html>
