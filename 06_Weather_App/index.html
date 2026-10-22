@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="eyebrow">WEATHER / YOUR CITY</p>
+      <form id="search">
+        <input id="city" value="Delhi" placeholder="Search city..." aria-label="City">
+        <button type="submit">Search</button>
+      </form>
+    </header>
+
+    <section class="current panel">
+      <div>
+        <p id="date" class="muted">Today</p>
+        <h1 id="place">Delhi</h1>
+        <p id="condition">Loading weather...</p>
+        <p class="temp"><span id="temp">--</span>°C</p>
+        <p class="muted">
+          Feels <span id="feels">--</span>° ·
+          High <span id="high">--</span>° ·
+          Low <span id="low">--</span>°
+        </p>
+      </div>
+      <div class="weather-mark" id="mark">--</div>
+    </section>
+
+    <section class="details">
+      <article class="panel">
+        <p>Humidity</p>
+        <strong id="humidity">--%</strong>
+      </article>
+      <article class="panel">
+        <p>Wind</p>
+        <strong id="wind">-- km/h</strong>
+      </article>
+      <article class="panel">
+        <p>UV index</p>
+        <strong id="uv">--</strong>
+      </article>
+      <article class="panel">
+        <p>Rain</p>
+        <strong id="rain">-- mm</strong>
+      </article>
+    </section>
+
+    <section class="panel forecast">
+      <h2>Hourly forecast</h2>
+      <div id="hours" class="hours">Loading...</div>
+    </section>
+
+    <section class="panel forecast">
+      <h2>Next 5 days</h2>
+      <div id="days">Loading...</div>
+    </section>
+
+    <p id="status" role="status"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

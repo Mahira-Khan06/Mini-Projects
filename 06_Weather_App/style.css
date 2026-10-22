@@ -1,0 +1,254 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --oat-milk: #F2E2DE;
+  --blush-petal: #E7B9B2;
+  --terracotta-clay: #C47A5C;
+  --sage-whisper: #A7B59C;
+  --misty-sky: #B7C6D6;
+  --olive-grove: #6E775C;
+
+  --background: var(--oat-milk);
+  --surface: #FAF5F0;
+  --primary: var(--terracotta-clay);
+  --accent: var(--blush-petal);
+  --text: #443C36;
+  --muted: #77766B;
+  --border: #DDD2C7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 14px;
+  background: var(--background);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+}
+
+.app {
+  width: min(760px, 100%);
+  margin: auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.eyebrow {
+  color: var(--olive-grove);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+form {
+  display: flex;
+  gap: 6px;
+}
+
+input,
+button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font: inherit;
+}
+
+input {
+  width: 150px;
+  min-width: 0;
+  background: var(--surface);
+  color: var(--text);
+  outline: 1px solid var(--border);
+}
+
+input:focus {
+  outline: 2px solid var(--terracotta-clay);
+}
+
+button {
+  background: var(--terracotta-clay);
+  color: #FFFFFF;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: var(--olive-grove);
+}
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.current {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  border-top: 4px solid var(--terracotta-clay);
+}
+
+h1 {
+  margin: 4px 0;
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--olive-grove);
+}
+
+h2 {
+  margin: 0 0 14px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--olive-grove);
+}
+
+.current p {
+  margin: 6px 0;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.temp {
+  color: var(--terracotta-clay);
+  font-size: 38px;
+  font-weight: 700;
+  margin: 12px 0;
+}
+
+.weather-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 76px;
+  min-height: 76px;
+  padding: 12px;
+  border-radius: 10px;
+  background: var(--misty-sky);
+  color: var(--text);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.details {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.details .panel {
+  padding: 12px;
+  border-top: 3px solid var(--sage-whisper);
+}
+
+.details .panel:nth-child(2) {
+  border-top-color: var(--misty-sky);
+}
+
+.details .panel:nth-child(3) {
+  border-top-color: var(--blush-petal);
+}
+
+.details .panel:nth-child(4) {
+  border-top-color: var(--terracotta-clay);
+}
+
+.details p {
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.details strong {
+  font-size: 15px;
+  color: var(--text);
+}
+
+.forecast {
+  margin-top: 10px;
+}
+
+.hours {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.hour {
+  min-width: 0;
+  padding: 10px 4px;
+  border-radius: 8px;
+  background: #F0E7DE;
+  text-align: center;
+}
+
+.hour:nth-child(even) {
+  background: #E5E9DF;
+}
+
+.hour p {
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.hour strong {
+  color: var(--terracotta-clay);
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.day {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.day:last-child {
+  border-bottom: 0;
+}
+
+.day strong {
+  font-weight: 600;
+}
+
+.day span {
+  font-size: 12px;
+}
+
+.day span:nth-child(2) {
+  color: var(--olive-grove);
+}
+
+.day span:last-child {
+  text-align: right;
+  color: var(--terracotta-clay);
+  font-weight: 600;
+}
+
+#status {
+  min-height: 16px;
+  color: var(--olive-grove);
+  font-size: 12px;
+}
