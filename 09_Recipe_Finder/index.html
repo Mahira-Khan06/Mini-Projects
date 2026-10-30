@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Finder</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <a class="brand" href="#">✳ Recipe Finder</a>
+
+        <nav>
+            <button class="nav active" data-view="discover">⌂ Discover</button>
+            <button class="nav" data-view="saved">♡ Saved recipes</button>
+        </nav>
+
+        <p class="side-label">BROWSE BY CUISINE</p>
+
+        <div class="cuisines">
+            <button data-cuisine="Italian">Italian</button>
+            <button data-cuisine="Indian">Indian</button>
+            <button data-cuisine="Chinese">Chinese</button>
+            <button data-cuisine="Mexican">Mexican</button>
+            <button data-cuisine="American">American</button>
+        </div>
+
+        <p class="quote">“Good food fuels<br>a better day.”</p>
+    </aside>
+
+    <main>
+        <header>
+            <p class="eyebrow">DISCOVER · COOK · ENJOY</p>
+            <h1 id="pageTitle">Find your next recipe</h1>
+            <p class="subtitle">
+                Search recipes, explore cuisines and save your favourites.
+            </p>
+        </header>
+
+        <form id="searchForm" class="search">
+            <span>⌕</span>
+            <input
+                id="searchInput"
+                type="search"
+                placeholder="Search recipes, e.g. pasta, chicken..."
+                aria-label="Search recipes"
+            >
+            <button type="submit">Search</button>
+        </form>
+
+        <section class="filters">
+
+            <select id="areaFilter" aria-label="Cuisine">
+                <option value="">All cuisines</option>
+                <option>American</option>
+                <option>British</option>
+                <option>Chinese</option>
+                <option>French</option>
+                <option>Indian</option>
+                <option>Italian</option>
+                <option>Japanese</option>
+                <option>Mexican</option>
+                <option>Thai</option>
+            </select>
+
+            <select id="categoryFilter" aria-label="Category">
+                <option value="">All categories</option>
+                <option>Beef</option>
+                <option>Chicken</option>
+                <option>Dessert</option>
+                <option>Lamb</option>
+                <option>Pasta</option>
+                <option>Seafood</option>
+                <option>Vegan</option>
+                <option>Vegetarian</option>
+            </select>
+
+            <select id="sortFilter" aria-label="Sort">
+                <option value="az">Sort: A–Z</option>
+                <option value="za">Sort: Z–A</option>
+            </select>
+
+            <button id="clearFilters" class="clear">
+                Clear filters
+            </button>
+
+        </section>
+
+        <div class="section-heading">
+            <h2 id="sectionTitle">Popular recipes</h2>
+            <span id="resultCount"></span>
+        </div>
+
+        <section id="recipeGrid" class="grid">
+            <p class="message">Loading recipes...</p>
+        </section>
+
+        <p class="credit">
+            Recipe data and photos provided by TheMealDB.
+        </p>
+
+    </main>
+</div>
+
+<!-- Recipe details popup -->
+
+<div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+
+    <div class="backdrop" data-close></div>
+
+    <article class="panel">
+        <button class="close" data-close>×</button>
+        <div id="details"></div>
+    </article>
+
+</div>
+
+<div id="toast" class="toast"></div>
+
+</body>
+</html>
