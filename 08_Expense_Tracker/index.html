@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="app">
+
+    <header class="header">
+        <div>
+            <p class="eyebrow">PERSONAL FINANCE</p>
+            <h1>Expense Tracker</h1>
+            <p class="subtitle">Keep track of where your money goes.</p>
+        </div>
+        <p id="today"></p>
+    </header>
+
+    <section class="summary">
+        <article class="summary-card balance-card">
+            <p>Total Balance</p>
+            <h2 id="balance">₹0</h2>
+        </article>
+
+        <article class="summary-card income-card">
+            <p>Total Income</p>
+            <h2 id="income">₹0</h2>
+        </article>
+
+        <article class="summary-card expense-card">
+            <p>Total Expenses</p>
+            <h2 id="expenses">₹0</h2>
+        </article>
+    </section>
+    <section class="panel">
+        <h2>Add Transaction</h2>
+
+        <form id="transactionForm">
+
+            <div class="type-switch">
+                <label>
+                    <input type="radio" name="type" value="expense" checked>
+                    Expense
+                </label>
+
+                <label>
+                    <input type="radio" name="type" value="income">
+                    Income
+                </label>
+            </div>
+
+            <div class="form-grid">
+
+                <div class="field">
+                    <label for="title">Description</label>
+                    <input
+                        type="text"
+                        id="title"
+                        placeholder="e.g. Grocery shopping"
+                        required
+                    >
+                </div>
+
+                <div class="field">
+                    <label for="amount">Amount (₹)</label>
+                    <input
+                        type="number"
+                        id="amount"
+                        placeholder="Enter amount"
+                        min="0.01"
+                        step="0.01"
+                        required
+                    >
+                </div>
+
+                <div class="field">
+                    <label for="category">Category</label>
+                    <select id="category" required>
+                        <option value="Food">Food</option>
+                        <option value="Shopping">Shopping</option>
+                        <option value="Transport">Transport</option>
+                        <option value="Bills">Bills</option>
+                        <option value="Personal">Personal</option>
+                        <option value="Education">Education</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="date">Date</label>
+                    <input type="date" id="date" required>
+                </div>
+
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" id="submitBtn">
+                    Add Transaction
+                </button>
+
+                <button type="button" id="cancelEdit" class="secondary-btn" hidden>
+                    Cancel
+                </button>
+            </div>
+        </form>
+    </section>
+    <section class="panel">
+        <div class="section-heading">
+            <h2>Transactions</h2>
+
+            <select id="filterCategory">
+                <option value="All">All Categories</option>
+                <option value="Food">Food</option>
+                <option value="Shopping">Shopping</option>
+                <option value="Transport">Transport</option>
+                <option value="Bills">Bills</option>
+                <option value="Personal">Personal</option>
+                <option value="Education">Education</option>
+                <option value="Other">Other</option>
+            </select>
+        </div>
+
+        <input
+            type="search"
+            id="search"
+            class="search"
+            placeholder="Search transactions..."
+        >
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Description</th>
+                        <th>Category</th>
+                        <th>Date</th>
+                        <th>Amount</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="transactionList"></tbody>
+            </table>
+        </div>
+
+        <p id="emptyMessage">
+            No transactions yet. Add one above!
+        </p>
+    </section>
+
+    <section class="analytics">
+
+        <article class="panel">
+            <h2>Spending by Category</h2>
+            <div class="chart-container">
+                <canvas id="categoryChart"></canvas>
+            </div>
+        </article>
+
+        <article class="panel">
+            <h2>Monthly Spending</h2>
+            <div class="chart-container">
+                <canvas id="monthlyChart"></canvas>
+            </div>
+        </article>
+
+    </section>
+
+    <section class="panel budget-section">
+
+        <div class="section-heading">
+            <div>
+                <h2>Budget Status</h2>
+                <p class="subtitle">Track your monthly spending limits.</p>
+            </div>
+
+            <span id="budgetMonth"></span>
+        </div>
+
+        <form id="budgetForm" class="budget-form">
+
+            <div class="field">
+                <label for="budgetCategory">Category</label>
+
+                <select id="budgetCategory">
+                    <option value="Food">Food</option>
+                    <option value="Shopping">Shopping</option>
+                    <option value="Transport">Transport</option>
+                    <option value="Bills">Bills</option>
+                    <option value="Personal">Personal</option>
+                    <option value="Education">Education</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="budgetAmount">Monthly limit (₹)</label>
+
+                <input
+                    type="number"
+                    id="budgetAmount"
+                    min="0.01"
+                    step="0.01"
+                    placeholder="Enter budget"
+                    required
+                >
+            </div>
+
+            <button type="submit">Save Budget</button>
+
+        </form>
+
+        <div id="budgetStatus"></div>
+
+    </section>
+
+    <p id="status" role="status"></p>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
