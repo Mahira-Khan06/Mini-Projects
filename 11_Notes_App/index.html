@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+
+        <a href="#" class="brand">
+            <span class="brand-leaf">✦</span>
+            <h2>Notes App</h2>
+            <small>WRITE · ORGANIZE · KEEP</small>
+        </a>
+
+        <nav class="navigation">
+            <button class="nav active" data-view="all">
+                <span>⌂</span> All Notes
+            </button>
+            <button class="nav" data-view="favorites">
+                <span>♡</span> Favorites
+            </button>
+            <button class="nav" data-view="archive">
+                <span>▱</span> Archive
+            </button>
+            <button class="nav" data-view="trash">
+                <span>♧</span> Trash
+            </button>
+        </nav>
+
+        <div class="sidebar-divider"></div>
+
+        <p class="sidebar-label">TAGS</p>
+
+        <div class="tag-list">
+            <button class="tag-filter" data-tag="Personal">
+                <i class="tag-dot personal"></i> Personal
+            </button>
+            <button class="tag-filter" data-tag="Study">
+                <i class="tag-dot study"></i> Study
+            </button>
+            <button class="tag-filter" data-tag="Work">
+                <i class="tag-dot work"></i> Work
+            </button>
+            <button class="tag-filter" data-tag="Ideas">
+                <i class="tag-dot ideas"></i> Ideas
+            </button>
+            <button class="tag-filter" data-tag="Important">
+                <i class="tag-dot important"></i> Important
+            </button>
+            <button class="tag-filter" data-tag="Travel">
+                <i class="tag-dot travel"></i> Travel
+            </button>
+        </div>
+
+        <div class="sidebar-quote">
+            <p>“Small notes<br>for a bigger<br>tomorrow.”</p>
+            <span></span>
+        </div>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="hero">
+
+            <div class="hero-text">
+                <p class="eyebrow">YOUR LITTLE CORNER</p>
+                <h1 id="pageHeading">Good Morning, Mahi.</h1>
+                <p>Capture your thoughts.</p>
+            </div>
+
+            <div class="hero-art">
+
+                <svg viewBox="0 0 500 300"
+                     xmlns="http://www.w3.org/2000/svg"
+                     fill="none">
+
+                    <defs>
+                        <linearGradient id="leafOrange" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#EBA05A"/>
+                            <stop offset="100%" stop-color="#B94D20"/>
+                        </linearGradient>
+
+                        <linearGradient id="leafRed" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#C75A31"/>
+                            <stop offset="100%" stop-color="#702B18"/>
+                        </linearGradient>
+
+                        <linearGradient id="leafGold" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#F4CB86"/>
+                            <stop offset="100%" stop-color="#D58A3C"/>
+                        </linearGradient>
+                    </defs>
+
+                    <!-- Background -->
+                    <circle cx="360" cy="135" r="105"
+                            fill="#E5A65E" opacity=".15"/>
+
+                    <circle cx="360" cy="135" r="75"
+                            stroke="#9B2E12" stroke-width="1" opacity=".3"/>
+
+                    <!-- Main branches -->
+                    <path d="M230 300 C260 220 300 160 420 30"
+                          stroke="#6C371A" stroke-width="5"
+                          stroke-linecap="round"/>
+
+                    <path d="M275 220 C220 170 150 135 40 130"
+                          stroke="#6C371A" stroke-width="4"
+                          stroke-linecap="round"/>
+
+                    <path d="M330 155 C350 110 360 75 355 30"
+                          stroke="#6C371A" stroke-width="3"/>
+
+                    <path d="M220 300 C180 240 120 215 35 210"
+                          stroke="#6C371A" stroke-width="3"/>
+
+                    <!-- Large orange leaf -->
+                    <path d="M355 95 C300 45 305 5 355 18
+                             C410 -5 430 45 355 95Z"
+                          fill="url(#leafOrange)"/>
+
+                    <path d="M355 95 Q355 45 355 18"
+                          stroke="#6C371A" stroke-width="2"/>
+
+                    <path d="M355 65 L325 35 M355 65 L395 35"
+                          stroke="#6C371A" stroke-width="1.3"
+                          opacity=".6"/>
+
+                    <!-- Red leaf -->
+                    <path d="M285 160 C220 130 225 75 275 100
+                             C325 65 340 125 285 160Z"
+                          fill="url(#leafRed)"/>
+
+                    <path d="M285 160 Q280 125 275 100"
+                          stroke="#6C371A" stroke-width="2"/>
+
+                    <path d="M280 135 L250 110 M280 135 L315 110"
+                          stroke="#6C371A" stroke-width="1.2"/>
+
+                    <!-- Golden leaf -->
+                    <path d="M420 185 C365 165 375 115 415 125
+                             C460 95 480 145 420 185Z"
+                          fill="url(#leafGold)"/>
+
+                    <path d="M420 185 Q420 150 415 125"
+                          stroke="#6C371A" stroke-width="2"/>
+
+                    <!-- Left orange leaf -->
+                    <path d="M145 135 C80 80 40 100 80 145
+                             C85 195 145 180 145 135Z"
+                          fill="url(#leafOrange)"/>
+
+                    <path d="M145 135 Q105 130 80 145"
+                          stroke="#6C371A" stroke-width="2"/>
+
+                    <!-- Bottom burgundy leaf -->
+                    <path d="M180 255 C120 205 85 230 125 270
+                             C155 305 185 285 180 255Z"
+                          fill="url(#leafRed)"/>
+
+                    <path d="M180 255 Q150 255 125 270"
+                          stroke="#6C371A" stroke-width="2"/>
+
+                    <!-- Small leaves -->
+                    <path d="M245 215 Q195 165 185 205
+                             Q195 240 245 215Z"
+                          fill="#A65A2E"/>
+
+                    <path d="M320 235 Q275 185 265 220
+                             Q280 255 320 235Z"
+                          fill="#D58A3C"/>
+
+                    <path d="M95 215 Q60 180 45 210
+                             Q60 240 95 215Z"
+                          fill="#B94D20"/>
+
+                    <!-- Berries -->
+                    <g fill="#702B18">
+                        <circle cx="445" cy="90" r="7"/>
+                        <circle cx="460" cy="103" r="6"/>
+                        <circle cx="438" cy="112" r="5"/>
+                        <circle cx="110" cy="65" r="6"/>
+                        <circle cx="125" cy="76" r="5"/>
+                    </g>
+
+                    <g fill="#EBA05A">
+                        <circle cx="470" cy="80" r="4"/>
+                        <circle cx="95" cy="80" r="4"/>
+                        <circle cx="205" cy="65" r="4"/>
+                    </g>
+
+                    <!-- Decorative dots -->
+                    <g fill="#9B2E12" opacity=".6">
+                        <circle cx="205" cy="35" r="3"/>
+                        <circle cx="390" cy="235" r="4"/>
+                        <circle cx="45" cy="45" r="3"/>
+                        <circle cx="165" cy="180" r="3"/>
+                    </g>
+
+                    <!-- Decorative curves -->
+                    <path d="M25 280 Q100 240 155 285"
+                          stroke="#9B2E12" stroke-width="1.5"
+                          opacity=".4"/>
+
+                    <path d="M370 270 Q420 230 480 255"
+                          stroke="#9B2E12" stroke-width="1.5"
+                          opacity=".4"/>
+
+                </svg>
+
+            </div>
+
+        </header>
+
+
+        <!-- TOOLBAR -->
+        <section class="toolbar">
+
+            <div class="search-box">
+                <span>⌕</span>
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search your notes..."
+                >
+            </div>
+
+            <button class="new-note-button" id="newNoteButton">
+                + New Note
+            </button>
+
+        </section>
+
+
+        <!-- NOTES HEADING -->
+        <div class="notes-heading">
+
+            <div>
+                <h2 id="sectionTitle">My Notes</h2>
+                <p id="noteCount">Your thoughts, all in one place.</p>
+            </div>
+
+            <div class="view-controls">
+
+                <button id="gridView" class="view-button active"
+                        aria-label="Grid view">▦</button>
+
+                <button id="listView" class="view-button"
+                        aria-label="List view">☰</button>
+
+                <select id="sortSelect">
+                    <option value="newest">Recent</option>
+                    <option value="oldest">Oldest</option>
+                    <option value="az">A–Z</option>
+                </select>
+
+            </div>
+
+        </div>
+
+
+        <!-- NOTES -->
+        <section id="notesContainer" class="notes-grid"></section>
+
+
+        <footer>
+            <p>“Notes are seeds of better ideas.”</p>
+        </footer>
+
+    </main>
+
+</div>
+
+<div id="noteModal" class="modal hidden">
+
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+
+    <div class="modal-card">
+
+        <div class="modal-header">
+            <h2 id="modalHeading">Create a Note</h2>
+            <button id="closeModal" class="close-button">×</button>
+        </div>
+
+        <form id="noteForm">
+
+            <input
+                type="text"
+                id="noteTitle"
+                placeholder="Give your note a title..."
+                maxlength="80"
+                required
+            >
+
+            <textarea
+                id="noteContent"
+                placeholder="Start writing your thoughts..."
+                rows="9"
+                required
+            ></textarea>
+
+            <div class="modal-footer">
+
+                <select id="noteTag">
+                    <option value="Personal">Personal</option>
+                    <option value="Study">Study</option>
+                    <option value="Work">Work</option>
+                    <option value="Ideas">Ideas</option>
+                    <option value="Important">Important</option>
+                    <option value="Travel">Travel</option>
+                </select>
+
+                <button type="submit" class="save-button">
+                    Save Note
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+<div id="toast" class="toast"></div>
+
+</body>
+</html>
